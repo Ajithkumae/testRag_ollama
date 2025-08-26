@@ -1,0 +1,4 @@
+Our school offers classes from Grade 1 to Grade 12. 
+Each grade has sections A, B, and C. 
+The school day begins at 8:30 AM and ends at 3:00 PM. 
+We also provide extracurricular activities such as football, music, and robotics.
